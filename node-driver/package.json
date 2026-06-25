@@ -1,0 +1,13 @@
+{
+  "name": "node-mongo-driver-mastery",
+  "version": "1.0.0",
+  "description": "Professional Node.js MongoDB driver integration utilizing the Repository Pattern and connection pooling.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.8.0",
+    "dotenv": "^16.4.5"
+  }
+}
